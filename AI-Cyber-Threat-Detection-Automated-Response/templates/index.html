@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cyber Threat Detection Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Cyber Threat Detection</h1>
+
+    <div class="card">
+        <span class="label">Attack Type:</span>
+        <span>{{ attack }}</span>
+    </div>
+
+    <div class="card">
+        <span class="label">Probability:</span>
+        <span>{{ probability }}</span>
+    </div>
+
+    <div class="card">
+        <span class="label">Severity:</span>
+        <span class="{{ severity|lower }}">{{ severity }}</span>
+    </div>
+
+    <div class="card">
+        <span class="label">Response:</span>
+        <span>{{ response }}</span>
+    </div>
+</div>
+
+</body>
+</html>

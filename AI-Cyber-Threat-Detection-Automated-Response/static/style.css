@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 420px;
+    margin: 80px auto;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #00e5ff;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #111;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    border-left: 5px solid #00e5ff;
+}
+
+.label {
+    font-weight: bold;
+    color: #00e5ff;
+}
+
+.low {
+    color: #00ff88;
+}
+
+.medium {
+    color: #ffaa00;
+}
+
+.high {
+    color: #ff4444;
+}
